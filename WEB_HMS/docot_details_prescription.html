@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard - Patient Details</title>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="doctor_details_prescription.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Doctor's Dashboard</h1>
+            <p>Manage patient details and prescriptions efficiently.</p>
+        </div>
+    </header>
+
+    <section class="dashboard-section">
+        <div class="patient-list">
+            <h2>Patients</h2>
+            <ul>
+                <li class="patient-item" data-patient-id="1" onclick="showPatientDetails('John Doe')">John Doe</li>
+                <li class="patient-item" data-patient-id="2" onclick="showPatientDetails('Jane Smith')">Jane Smith</li>
+                <li class="patient-item" data-patient-id="3" onclick="showPatientDetails('Michael Johnson')">Michael Johnson</li>
+                <li class="patient-item" data-patient-id="4" onclick="showPatientDetails('Emily Davis')">Emily Davis</li>
+                <li class="patient-item" data-patient-id="5" onclick="showPatientDetails('William Brown')">William Brown</li>
+                <!-- Add more patients as needed -->
+            </ul>
+        </div>
+
+        <div class="patient-details">
+            <h2>Patient Details</h2>
+            <div id="details-content">
+                <p>Select a patient to view details.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 MedCare Hospital. All rights reserved.</p>
+    </footer>
+
+    <script src="doctor_details_prescrition.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bed Booking Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background: #f9f9f9;
+        }
+        label {
+            display: block;
+            margin: 10px 0 5px;
+        }
+        input[type="text"], input[type="date"], input[type="tel"], input[type="number"], textarea, select {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0 20px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            color: #fff;
+            background-color: #007bff;
+            cursor: pointer;
+        }
+        button.cancel {
+            background-color: #dc3545;
+        }
+        button:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Bed Booking Form</h2>
+        <form>
+            <!-- Patient Details -->
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+            
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <label for="contact">Contact Number</label>
+            <input type="tel" id="contact" name="contact" placeholder="Enter your contact number" required>
+
+            <label for="address">Address</label>
+            <textarea id="address" name="address" rows="3" placeholder="Enter your address"></textarea>
+
+
+            <label for="department">Department</label>
+            <select id="department" name="department" required>
+                <option value="" disabled selected>Select a department</option>
+                <option value="General Ward">General Ward</option>
+                <option value="ICU">ICU</option>
+                <option value="Maternity Ward">Maternity Ward</option>
+            </select>
+
+            <label for="room">Room Type</label>
+            <select id="room" name="room" required>
+                <option value="" disabled selected>Select a room type</option>
+                <option value="Private Room">Private Room</option>
+                <option value="Shared Room">Shared Room</option>
+                <option value="Ward">Ward</option>
+            </select>
+
+            <label for="checkin">Check-in Date</label>
+            <input type="date" id="checkin" name="checkin" required>
+
+
+            <!-- Medical Condition -->
+            <label for="condition">Medical Condition</label>
+            <textarea id="condition" name="condition" rows="4" placeholder="Briefly describe the medical condition"></textarea>
+
+            <!-- Submit and Cancel Buttons -->
+            <button type="submit">Submit</button>
+            <button type="reset" class="cancel">Cancel</button>
+        </form>
+    </div>
+
+    <!-- JavaScript to disable past dates -->
+    <script>
+        
+        const today = new Date().toISOString().split('T')[0];
+       
+        document.getElementById('checkin').setAttribute('min', today);
+    </script>
+</body>
+</html>

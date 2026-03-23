@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor's Appointment Management</title>
+    <link rel="stylesheet" href="viewappointments.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <img src="medcare2.jpg" alt="Hospital Logo">
+                </a>
+                <ul>
+                    <li><a href="#today">Today's Appointments</a></li>
+                    <li><a href="#past">Past Appointments</a></li>
+                    <li><a href="#future">Future Appointments</a></li>
+                    <li><a href="doctorprofile.html">Doctor's Profile</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-headline">Welcome, Dr. Ellie Marcus</h1>
+            <p class="hero-subheadline">Manage your appointments efficiently and stay organized.</p>
+        </div>
+    </section>
+
+    <!-- Today's Appointments -->
+    <section id="today" class="appointments-section">
+        <div class="container">
+            <h2>Today's Appointments</h2>
+            <div class="appointments-list">
+                <!-- Today's Appointments -->
+                <div class="appointment-card">
+                    <h3>Patient Name: John Doe</h3>
+                    <p>Time: 10:00 AM</p>
+                    <p>Reason: Routine Checkup</p>
+                    <p>Documents: <a href="doc1.pdf" target="_blank">View Document</a></p>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="done-john" class="done-checkbox">
+                        Mark as Done
+                    </label>
+                </div>
+                <div class="appointment-card">
+                    <h3>Patient Name: Alice Green</h3>
+                    <p>Time: 10:30 AM</p>
+                    <p>Reason: Blood Pressure Check</p>
+                    <p>Documents: <a href="doc2.pdf" target="_blank">View Document</a></p>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="done-alice" class="done-checkbox">
+                        Mark as Done
+                    </label>
+                </div>
+                <div class="appointment-card">
+                    <h3>Patient Name: Bob Johnson</h3>
+                    <p>Time: 11:00 AM</p>
+                    <p>Reason: Diabetes Consultation</p>
+                    <p>Documents: <a href="doc3.pdf" target="_blank">View Document</a></p>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="done-bob" class="done-checkbox">
+                        Mark as Done
+                    </label>
+                </div>
+                <div class="appointment-card">
+                    <h3>Patient Name: Clara Brown</h3>
+                    <p>Time: 11:30 AM</p>
+                    <p>Reason: Allergy Test</p>
+                    <p>Documents: <a href="doc4.pdf" target="_blank">View Document</a></p>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="done-clara" class="done-checkbox">
+                        Mark as Done
+                    </label>
+                </div>
+                <div class="appointment-card">
+                    <h3>Patient Name: David Wilson</h3>
+                    <p>Time: 12:00 PM</p>
+                    <p>Reason: Annual Physical Exam</p>
+                    <p>Documents: <a href="doc5.pdf" target="_blank">View Document</a></p>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="done-david" class="done-checkbox">
+                        Mark as Done
+                    </label>
+                </div>
+                <!-- Add more today's appointments here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Past Appointments -->
+    <section id="past" class="appointments-section">
+        <div class="container">
+            <h2>Past Appointments</h2>
+            <div class="appointments-list">
+                <!-- Past Appointments -->
+                <div class="appointment-card">
+                    <h3>Patient Name: Emma White</h3>
+                    <p>Date: 25th August 2024</p>
+                    <p>Reason: Blood Test</p>
+                    <p>Documents: <a href="doc6.pdf" target="_blank">View Document</a></p>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="done-emma" class="done-checkbox" checked disabled>
+                        Appointment Completed
+                    </label>
+                </div>
+                <div class="appointment-card">
+                    <h3>Patient Name: Frank Lewis</h3>
+                    <p>Date: 20th August 2024</p>
+                    <p>Reason: Cardiologist Consultation</p>
+                    <p>Documents: <a href="doc7.pdf" target="_blank">View Document</a></p>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="done-frank" class="done-checkbox" checked disabled>
+                        Appointment Completed
+                    </label>
+                </div>
+                <div class="appointment-card">
+                    <h3>Patient Name: Grace Miller</h3>
+                    <p>Date: 15th August 2024</p>
+                    <p>Reason: Follow-up Consultation</p>
+                    <p>Documents: <a href="doc8.pdf" target="_blank">View Document</a></p>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="done-grace" class="done-checkbox" checked disabled>
+                        Appointment Completed
+                    </label>
+                </div>
+                <div class="appointment-card">
+                    <h3>Patient Name: Harry Clark</h3>
+                    <p>Date: 10th August 2024</p>
+                    <p>Reason: Surgery Follow-up</p>
+                    <p>Documents: <a href="doc9.pdf" target="_blank">View Document</a></p>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="done-harry" class="done-checkbox" checked disabled>
+                        Appointment Completed
+                    </label>
+                </div>
+                <div class="appointment-card">
+                    <h3>Patient Name: Ivy Adams</h3>
+                    <p>Date: 5th August 2024</p>
+                    <p>Reason: Routine Checkup</p>
+                    <p>Documents: <a href="doc10.pdf" target="_blank">View Document</a></p>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="done-ivy" class="done-checkbox" checked disabled>
+                        Appointment Completed
+                    </label>
+                </div>
+                <!-- Add more past appointments here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Appointments -->
+    <section id="future" class="appointments-section">
+        <div class="container">
+            <h2>Future Appointments</h2>
+            <div class="appointments-list">
+                <!-- Future Appointments -->
+                <div class="appointment-card">
+                    <h3>Patient Name: Jake Brown</h3>
+                    <p>Date: 5th September 2024</p>
+                    <p>Time: 2:00 PM</p>
+                    <p>Reason: Follow-up Consultation</p>
+                    <p>Documents: <a href="doc11.pdf" target="_blank">View Document</a></p>
+                </div>
+                <div class="appointment-card">
+                    <h3>Patient Name: Karen Davis</h3>
+                    <p>Date: 10th September 2024</p>
+                    <p>Time: 3:00 PM</p>
+                    <p>Reason: Routine Checkup</p>
+                    <p>Documents: <a href="doc12.pdf" target="_blank">View Document</a></p>
+                </div>
+                <div class="appointment-card">
+                    <h3>Patient Name: Liam Martin</h3>
+                    <p>Date: 15th September 2024</p>
+                    <p>Time: 4:00 PM</p>
+                    <p>Reason: Diabetes Consultation</p>
+                    <p>Documents: <a href="doc13.pdf" target="_blank">View Document</a></p>
+                </div>
+                <div class="appointment-card">
+                    <h3>Patient Name: Maya Lee</h3>
+                    <p>Date: 20th September 2024</p>
+                    <p>Time: 11:00 AM</p>
+                    <p>Reason: Annual Physical Exam</p>
+                    <p>Documents: <a href="doc14.pdf" target="_blank">View Document</a></p>
+                </div>
+                <div class="appointment-card">
+                    <h3>Patient Name: Noah Taylor</h3>
+                    <p>Date: 25th September 2024</p>
+                    <p>Time: 9:00 AM</p>
+                    <p>Reason: Cardiologist Consultation</p>
+                    <p>Documents: <a href="doc15.pdf" target="_blank">View Document</a></p>
+                </div>
+                <!-- Add more future appointments here -->
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 MedCare Hospital. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="doctorapp.js"></script>
+
+</body>
+</html>

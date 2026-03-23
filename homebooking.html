@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Date Picker</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+    <link rel="stylesheet" href="homebooking.css">
+</head>
+<body>
+
+<p>Select Date: <input type="text" id="date"></p>
+<div id="available-slots"></div>
+<form id="appointment-form" style="display:none;">
+    <input type="text" id="name" placeholder="Name" required>
+  
+    <input type="text" id="address" placeholder="Address" required>
+    <select id="time" required></select>
+    
+    <button type="submit">Book Appointment</button>
+
+</form>
+<p id="response-message"></p>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+<script src="homebooking.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Management Dashboard</title>
+
+    <!-- Boxicons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <!-- LINKED CSS FILE -->
+    <link rel="stylesheet" href="managmentdashboard.css">
+</head>
+
+<body>
+
+    <!-- HEADER SECTION -->
+    <header>
+        <div class="image-container">
+            <img src="IMG Doctordashboard/img6.jpg" alt="Hospital Image" class="blurred-image">
+
+            <div class="overlay-text">
+                <h1>Welcome back Staff</h1>
+                <p>Manage The Service</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- FEATURES SECTION -->
+    <section class="features-section">
+        <h2>Manage</h2>
+
+        <div class="features">
+
+            <!-- Manage Doctors -->
+            <a href="managment_doctor.html">
+                <div class="feature-box">
+                    <i class='bx bx-user'></i>
+                    <h3>Manage Doctors</h3>
+                    <p>View and manage all hospital doctors.</p>
+                </div>
+            </a>
+
+            <!-- Manage All Staff Tasks -->
+            <a href="managmentstaff.html">
+                <div class="feature-box">
+                    <i class='bx bx-task'></i>
+                    <h3>Manage All Tasks</h3>
+                    <p>Manage the activities of your staff.</p>
+                </div>
+            </a>
+
+            <!-- Blood & Bed Requests -->
+            <a href="managment_request.html">
+                <div class="feature-box">
+                    <i class='bx bx-bell'></i>
+                    <h3>View Requests</h3>
+                    <p>Check blood & bed requests.</p>
+                </div>
+            </a>
+
+            <!-- NEW BUTTON : Hospital Layout -->
+            <a href="hospital_layout.html">
+                <div class="feature-box">
+                    <i class='bx bx-building-house'></i>
+                    <h3>Hospital Layout</h3>
+                    <p>View the structure and departments of the hospital.</p>
+                </div>
+            </a>
+
+            <!-- NEW BUTTON : Billing Section -->
+            <a href="billing_section.html">
+                <div class="feature-box">
+                    <i class='bx bx-wallet'></i>
+                    <h3>Billing</h3>
+                    <p>Manage hospital billing and invoices.</p>
+                </div>
+            </a>
+
+            <!-- NEW BUTTON : Inventory -->
+            <a href="inventory.html">
+                <div class="feature-box">
+                    <i class='bx bx-package'></i>
+                    <h3>Inventory</h3>
+                    <p>Manage hospital medicines & equipment stock.</p>
+                </div>
+            </a>
+
+        </div>
+    </section>
+    <button id="hospitalLayoutBtn" class="btn btn-hospital-layout">
+    <i class='bx bx-map'></i> Hospital Layout
+</button>
+
+<script>
+    document.getElementById('hospitalLayoutBtn').addEventListener('click', () => {
+        window.location.href = 'hospitallayout.html';
+    });
+</script>
+<!-- Existing button -->
+<button id="billingBtn" class="btn">Open Billing</button>
+
+<script>
+    document.getElementById('billingBtn').addEventListener('click', function() {
+        window.location.href = 'billing_section.html';
+    });
+</script>
+<a href="inventory.html" class="btn">Inventory</a>
+
+
+
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+        <div class="footer-content">
+
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: contact@hospital.com</p>
+                <p>Phone: (123) 456-7890</p>
+                <p>Address: 123 Health St, Wellness City</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Patient Checkup Equipments</a></li>
+                    <li><a href="#">Chat</a></li>
+                    <li><a href="#">Video Call</a></li>
+                    <li><a href="#">Blood</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a class="social-icon"><i class='bx bxl-facebook'></i></a>
+                    <a class="social-icon"><i class='bx bxl-twitter'></i></a>
+                    <a class="social-icon"><i class='bx bxl-instagram'></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 Hospital Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JS File -->
+    <script src="doctordashboard.js"></script>
+
+</body>
+
+</html>

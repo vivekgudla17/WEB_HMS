@@ -1,0 +1,51 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e6f4ea; /* Light green background for a pleasant feel */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+}
+
+.message {
+    display: inline-block;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+
+.tick-container {
+    margin-bottom: 20px;
+}
+
+.tick-icon {
+    width: 70px;
+    height: 70px;
+    fill: none;
+    stroke: #4caf50;
+    stroke-width: 4;
+    stroke-dasharray: 100;
+    stroke-dashoffset: 100;
+    animation: tick 0.6s ease forwards;
+}
+
+@keyframes tick {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+p {
+    font-size: 24px;
+    color: #333;
+    margin: 0;
+    font-weight: 600;
+}

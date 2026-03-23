@@ -1,0 +1,140 @@
+/* Basic reset and body styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* Container styling */
+.medicine-description-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.medicine-description-container:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+}
+
+/* Header styling */
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2.5em;
+    border-bottom: 3px solid #007bff;
+    padding-bottom: 10px;
+    animation: slideIn 1s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Search box styling */
+input#search-medicine {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input#search-medicine:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.3);
+}
+
+/* Medicine info section styling */
+.medicine-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Medicine item styling */
+.medicine-item {
+    background-color: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    width: calc(33.333% - 20px); /* Adjust for spacing */
+    box-sizing: border-box;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.medicine-item:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Medicine item title styling */
+.medicine-item h2 {
+    margin-top: 0;
+    color: #007bff;
+    font-size: 1.8em;
+    transition: color 0.3s ease;
+}
+
+.medicine-item:hover h2 {
+    color: #0056b3;
+}
+
+/* Medicine item paragraph styling */
+.medicine-item p {
+    margin: 10px 0;
+    line-height: 1.6;
+    font-size: 16px;
+    color: #555;
+    transition: color 0.3s ease;
+}
+
+.medicine-item p strong {
+    color: #333;
+}
+
+.medicine-item:hover p {
+    color: #333;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .medicine-item {
+        width: calc(50% - 20px); /* Two items per row on medium screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .medicine-item {
+        width: 100%; /* One item per row on small screens */
+    }
+}

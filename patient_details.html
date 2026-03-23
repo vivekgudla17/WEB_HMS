@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor's Dashboard</title>
+    <link rel="stylesheet" href="patient_details.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="header">
+            <h1>Patient Deatils & Prescriptions</h1>
+        </header>
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="doctordashboard.html">Home</a></li>
+                <li><a href="#">Patients</a></li>
+                <li><a href="viewappointments.html">Appointments</a></li>
+                <li><a href="#">Settings</a></li>
+                <li><a href="#">Logout</a></li>
+            </ul>
+        </nav>
+
+        <div class="patient-list">
+            <h2>Patients</h2>
+            <ul id="patient-names">
+                <!-- Patients' names will be populated here -->
+            </ul>
+        </div>
+
+        <div class="patient-details">
+            <h2>Patient Details</h2>
+            <div id="details">
+                <p>Select a patient to view details.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="patient_details.js"></script>
+</body>
+</html>

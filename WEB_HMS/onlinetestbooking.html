@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Appointment</title>
+    <!-- jQuery UI CSS for Datepicker -->
+    <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="onlinetestbooking.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Online Appointment Booking</h1>
+
+        <form id="appointment-form">
+            <h2>Patient Details</h2>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="address">Home Address:</label>
+            <textarea id="address" name="address" required></textarea>
+
+            <label for="date">Preferred Date:</label>
+            <input type="text" id="date" name="date" required>
+
+            <label for="time">Preferred Time:</label>
+            <input type="time" id="time" name="time" required>
+
+            <button type="submit">Find Available Slots</button>
+        </form>
+
+        <div id="availability" style="display: none;">
+            <h2>Available Slots</h2>
+            <div id="availability-table-container">
+                <h3>Doctor's Availability</h3>
+                <table id="availability-table">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Video Slots</th>
+                            <th>Chat Slots</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Availability rows will be inserted here -->
+                    </tbody>
+                </table>
+            </div>
+            <div id="video-slots">
+                <h3>Video Interaction</h3>
+                <label for="video-times">Select Time:</label>
+                <select id="video-times">
+                    <option value="">Select a time</option>
+                </select>
+            </div>
+            <div id="chat-slots">
+                <h3>Chat Interaction</h3>
+                <label for="chat-times">Select Time:</label>
+                <select id="chat-times">
+                    <option value="">Select a time</option>
+                </select>
+            </div>
+            <a href="booked.html">
+            <button id="book-appointment" style="display: none;" disabled>Book Appointment</button>
+        </a>
+        </div>
+
+        <div id="response-message"></div>
+    </div>
+
+    <!-- jQuery and jQuery UI JS for Datepicker -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+    <!-- Custom JS -->
+    <script src="onlinetestbooking.js"></script>
+</body>
+</html>

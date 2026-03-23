@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Booking</title>
+    <link rel="stylesheet" href="Testbooking.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="booking-container">
+    <div class="booking-card">
+        <h2><i class="fas fa-vials"></i> Book Lab Test</h2>
+        <form id="bookingForm">
+            
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required>
+
+            <label for="contact">Contact Info:</label>
+            <input type="text" id="contact" name="contact" placeholder="Phone or Email" required>
+
+            <label for="date">Select Date:</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="time">Select Time:</label>
+            <input type="time" id="time" name="time" required>
+
+            <label for="test">Choose Test Type:</label>
+            <select id="test" name="test" required>
+                <option value="">Select Test</option>
+                <option value="Blood Test">Blood Test</option>
+                <option value="Urine Test">Urine Test</option>
+                <option value="COVID-19 Test">COVID-19 Test</option>
+                <option value="X-Ray">X-Ray</option>
+                <option value="MRI Scan">MRI Scan</option>
+            </select>
+
+            <input type="submit" value="Book Test">
+        </form>
+        <p>For any inquiries, contact us at <a href="tel:+1234567890">+1234567890</a> or <a href="mailto:info@hospital.com">info@hospital.com</a></p>
+    </div>
+</div>
+
+<!-- Success Modal -->
+<div id="successModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <h3><i class="fas fa-check-circle"></i> Booking Confirmed!</h3>
+        <p>Thank you! Your test has been successfully booked.</p>
+        <button onclick="closeModal()">Close</button>
+    </div>
+</div>
+
+<script>
+    // Prevent past dates
+    const today = new Date().toISOString().split('T')[0];
+    document.getElementById("date").setAttribute('min', today);
+
+    const form = document.getElementById('bookingForm');
+    const modal = document.getElementById('successModal');
+    const closeBtn = document.querySelector('.close-btn');
+
+    form.addEventListener('submit', function(e){
+        e.preventDefault();
+
+        // Here you can also save data via backend API
+
+        // Show success modal
+        modal.style.display = 'flex';
+        form.reset();
+    });
+
+    closeBtn.addEventListener('click', function(){
+        modal.style.display = 'none';
+    });
+
+    window.addEventListener('click', function(e){
+        if(e.target == modal){
+            modal.style.display = 'none';
+        }
+    });
+</script>
+
+</body>
+</html>

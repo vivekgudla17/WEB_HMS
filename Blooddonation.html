@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Donation - Hospital Website</title>
+    <link rel="stylesheet" href="Blooddonation.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Blood Donation Sub-Feature</h1>
+
+        <!-- Eligibility Criteria -->
+        <section class="section">
+            <h2>Eligibility Criteria</h2>
+            <p>Before donating blood, please ensure that you meet the following criteria:</p>
+            <ul>
+                <li>Age between 18-65 years</li>
+                <li>Weight above 50kg</li>
+                <li>No chronic illnesses</li>
+                <li>Not recently traveled to malaria-prone areas</li>
+                <li>Free from infections or recent surgeries</li>
+            </ul>
+        </section>
+
+        <!-- Blood Donation Process -->
+        <section class="section">
+            <h2>Blood Donation Process</h2>
+            <p>Here is what you can expect when donating blood:</p>
+            <ul>
+                <li>Preparation: Hydrate and eat a healthy meal before donating.</li>
+                <li>Donation: The donation process usually takes about 10-15 minutes.</li>
+                <li>Recovery: Rest for a few minutes, have a snack, and drink fluids.</li>
+            </ul>
+        </section>
+
+        <!-- Donation Schedule -->
+        <section class="section">
+            <h2>Donation Schedule</h2>
+            <p>Check available dates for blood donation and book your slot:</p>
+            <form>
+                <label for="date">Select Date:</label>
+                <input type="date" id="date" name="date" required>
+                <br><br>
+                <label for="time">Select Time:</label>
+                <input type="time" id="time" name="time" required>
+                <br><br>
+                <input type="submit" value="Book Appointment">
+            </form>
+        </section>
+
+        <!-- Donor Registration -->
+        <section class="section">
+            <h2>Donor Registration</h2>
+            <form class="donor-form">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="age">Age:</label>
+                <input type="text" id="age" name="age" required>
+
+                <label for="weight">Weight:</label>
+                <input type="text" id="weight" name="Weight" required>
+
+                <label for="diseases">Past Chronic disease:</label>
+                <input type="text" id="diseases" name="diseases" required>
+
+                <label for="contact">Contact Information:</label>
+                <input type="text" id="contact" name="contact" required>
+
+                <label for="blood-type">Blood Type:</label>
+                <select id="blood-type" name="blood-type" required>
+                    <option value="A+">A+</option>
+                    <option value="A-">A-</option>
+                    <option value="B+">B+</option>
+                    <option value="B-">B-</option>
+                    <option value="AB+">AB+</option>
+                    <option value="AB-">AB-</option>
+                    <option value="O+">O+</option>
+                    <option value="O-">O-</option>
+                </select>
+                
+                <input type="submit" value="Register">
+            </form>
+        </section>
+
+        <!-- Nearby Donation Centers -->
+        <section class="section">
+            <h2>Nearby Donation Centers</h2>
+            <p>Find the nearest donation centers:</p>
+            <ul>
+                <li><strong>Main Hospital Blood Bank</strong> - Contact: 555-1234</li>
+                
+            </ul>
+        </section>
+
+        <!-- Donor Benefits -->
+        <section class="section">
+            <h2>Donor Benefits</h2>
+            <p>As a donor, you will receive:</p>
+            <ul>
+                <li>A free health checkup</li>
+                <li>A certificate of appreciation</li>
+                <li>Refreshments after donation</li>
+            </ul>
+        </section>
+
+        <!-- Urgent Blood Requests -->
+        <section class="section">
+            <h2>Urgent Blood Requests</h2>
+            <p>Currently, we need urgent donations for the following blood types:</p>
+            <ul>
+                <li><strong>A-</strong> - Contact: 555-1122</li>
+                <li><strong>O+</strong> - Contact: 555-3344</li>
+            </ul>
+        </section>
+
+        <!-- Blood Type Information -->
+        <section class="section">
+            <h2>Blood Type Information</h2>
+            <p>Learn about different blood types and compatibility:</p>
+            <ul>
+                <li><strong>O-</strong>: Universal donor</li>
+                <li><strong>AB+</strong>: Universal recipient</li>
+                <li>Compatibility varies based on blood type.</li>
+            </ul>
+        </section>
+
+        <!-- Consent and Agreement -->
+        <section class="section">
+            <h2>Consent and Agreement</h2>
+            <form class="consent-form">
+                <label>
+                    <input type="checkbox" required> I have read and understood the terms of donation.
+                </label>
+                <br>
+                <label>
+                    <input type="checkbox" required> I confirm that I meet the eligibility criteria for blood donation.
+                </label>
+                <br>
+                <label>
+                    <input type="checkbox" required> I agree to the privacy and data usage policies.
+                </label>
+                <br>
+                <label>
+                    <input type="checkbox" required> I understand that I can withdraw my consent at any time.
+                </label>
+                <br><br>
+                
+                <input type="submit" value="Submit Consent">
+            </form>
+        </section>
+
+    </div>
+</body>
+</html>

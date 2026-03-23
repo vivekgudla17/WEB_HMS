@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f4f6f9;
+  color: #333;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #007bff;
+  color: white;
+  padding: 20px;
+}
+
+.header h1 {
+  font-size: 24px;
+}
+
+.btn-back {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  background: rgba(255,255,255,0.2);
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.btn-back:hover {
+  background: rgba(255,255,255,0.4);
+}
+
+.billing-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.patient-selection {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.patient-selection input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.billing-form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.billing-form h2 {
+  margin-bottom: 15px;
+  color: #007bff;
+}
+
+#invoiceTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+#invoiceTable th, #invoiceTable td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+#invoiceTable th {
+  background: #f0f0f0;
+}
+
+#addServiceBtn {
+  background: #28a745;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: background 0.3s;
+}
+
+#addServiceBtn:hover {
+  background: #218838;
+}
+
+.totals p {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.totals strong {
+  font-size: 20px;
+}
+
+.billing-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.billing-actions button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#generateInvoice {
+  background: #007bff;
+  color: white;
+}
+
+#generateInvoice:hover {
+  background: #0056b3;
+}
+
+#printInvoice {
+  background: #6c757d;
+  color: white;
+}
+
+#printInvoice:hover {
+  background: #5a6268;
+}

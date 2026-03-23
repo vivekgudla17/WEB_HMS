@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Management Staff - Requests</title>
+    <!-- Link to Google Fonts for 'Poppins' -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Basic styling for the page */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to right, #74ebd5, #acb6e5);;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Container for blood and bed sections */
+        .container {
+            width: 80%;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        /* Section box style */
+        .section {
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+            padding: 25px;
+            width: 45%;
+            overflow: hidden;
+        }
+
+        /* Heading style */
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        /* Each request style */
+        .request {
+            margin-bottom: 20px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            background: #f9f9f9;
+        }
+
+        /* Paragraph style */
+        .request p {
+            margin: 5px 0;
+            font-size: 1rem;
+            color: #555;
+        }
+
+        /* Styling for the buttons */
+        .status-btn {
+            border: none;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            font-size: 1rem;
+            margin-right: 10px;
+            display: inline-block;
+        }
+
+        /* Available button style */
+        .status-btn.available {
+            background: linear-gradient(45deg, #28a745, #218838);
+        }
+
+        /* Unavailable button style */
+        .status-btn.unavailable {
+            background: linear-gradient(45deg, #dc3545, #c82333);
+        }
+
+        /* Hover effect for buttons */
+        .status-btn:hover {
+            transform: scale(1.05);
+        }
+
+        /* Inactive buttons */
+        .inactive {
+            background: #ddd;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Blood Requests Section -->
+        <div class="section">
+            <h2>Blood Requests</h2>
+            <div class="request">
+                <p><strong>Patient Name:</strong> John Doe</p>
+                <p><strong>Address:</strong> 1234 Main St, Cityville</p>
+                <p><strong>Blood Type:</strong> A+</p>
+                <p><strong>Amount:</strong> 2 units</p>
+                <button class="status-btn available" onclick="setStatus(this, 'bloodA+', 'available')">Available</button>
+                <button class="status-btn unavailable" onclick="setStatus(this, 'bloodA+', 'unavailable')">Unavailable</button>
+            </div>
+            <div class="request">
+                <p><strong>Patient Name:</strong> Jane Smith</p>
+                <p><strong>Address:</strong> 5678 Oak Dr, Cityville</p>
+                <p><strong>Blood Type:</strong> O-</p>
+                <p><strong>Amount:</strong> 1 unit</p>
+                <button class="status-btn available" onclick="setStatus(this, 'bloodO-', 'available')">Available</button>
+                <button class="status-btn unavailable" onclick="setStatus(this, 'bloodO-', 'unavailable')">Unavailable</button>
+            </div>
+            <div class="request">
+                <p><strong>Patient Name:</strong> Mary Johnson</p>
+                <p><strong>Address:</strong> 9101 Pine St, Cityville</p>
+                <p><strong>Blood Type:</strong> B+</p>
+                <p><strong>Amount:</strong> 3 units</p>
+                <button class="status-btn available" onclick="setStatus(this, 'bloodB+', 'available')">Available</button>
+                <button class="status-btn unavailable" onclick="setStatus(this, 'bloodB+', 'unavailable')">Unavailable</button>
+            </div>
+        </div>
+
+        <!-- Bed Requests Section -->
+        <div class="section">
+            <h2>Bed Requests</h2>
+            <div class="request">
+                <p><strong>Patient Name:</strong> Alice Brown</p>
+                <p><strong>Address:</strong> 3456 Birch Ln, Cityville</p>
+                <p><strong>Bed Type:</strong> ICU</p>
+                <button class="status-btn available" onclick="setStatus(this, 'bedICU', 'available')">Available</button>
+                <button class="status-btn unavailable" onclick="setStatus(this, 'bedICU', 'unavailable')">Unavailable</button>
+            </div>
+            <div class="request">
+                <p><strong>Patient Name:</strong> Bob Green</p>
+                <p><strong>Address:</strong> 7890 Cedar Rd, Cityville</p>
+                <p><strong>Bed Type:</strong> General</p>
+                <button class="status-btn available" onclick="setStatus(this, 'bedGeneral', 'available')">Available</button>
+                <button class="status-btn unavailable" onclick="setStatus(this, 'bedGeneral', 'unavailable')">Unavailable</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Inline JavaScript -->
+    <script>
+        // Function to handle the status change
+        function setStatus(button, category, status) {
+            // Find the parent div of the clicked button (the request container)
+            let parent = button.parentElement;
+
+            // Find both the available and unavailable buttons within the same request
+            let availableBtn = parent.querySelector('.available');
+            let unavailableBtn = parent.querySelector('.unavailable');
+
+            // Change button styles based on the selection
+            if (status === 'available') {
+                availableBtn.classList.remove('inactive');
+                unavailableBtn.classList.add('inactive');
+            } else if (status === 'unavailable') {
+                unavailableBtn.classList.remove('inactive');
+                availableBtn.classList.add('inactive');
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,206 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+/* Header Styles */
+header {
+    background-color: #2f3542;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.header-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    animation: fadeInDown 1s ease-out;
+}
+
+.header-content p {
+    font-size: 1.2rem;
+    animation: fadeInUp 1.5s ease-out;
+}
+
+/* Dashboard Section */
+.dashboard-section {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    animation: fadeIn 2s ease-in;
+}
+
+.patient-list, .patient-details {
+    background-color: white;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    min-width: 300px;
+    transition: transform 0.3s;
+}
+
+.patient-list:hover, .patient-details:hover {
+    transform: translateY(-5px);
+}
+
+.patient-list h2, .patient-details h2 {
+    margin-bottom: 20px;
+    color: #2f3542;
+}
+
+.patient-list ul {
+    list-style: none;
+}
+
+.patient-item {
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #f1f2f6;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.patient-item:hover {
+    background-color: #ced6e0;
+    transform: scale(1.02);
+}
+
+.patient-item.active {
+    background-color: #a4b0be;
+    color: white;
+}
+
+/* Patient Details */
+.patient-details #details-content {
+    text-align: left;
+}
+
+.patient-details p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.prescription {
+    background-color: #f1f2f6;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    animation: slideIn 0.5s ease-out;
+}
+
+.prescription h4 {
+    margin-bottom: 5px;
+    color: #2f3542;
+}
+
+.prescription p {
+    color: #57606f;
+}
+
+.disease-details {
+    background-color: #ffcccc;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    animation: slideIn 0.7s ease-out;
+}
+
+.disease-details h4 {
+    margin-bottom: 5px;
+    color: #e74c3c;
+}
+
+.disease-details p {
+    color: #c0392b;
+}
+
+.health-update {
+    background-color: #dff9fb;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    animation: slideIn 0.9s ease-out;
+}
+
+.health-update h4 {
+    margin-bottom: 5px;
+    color: #1abc9c;
+}
+
+.health-update p {
+    color: #16a085;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #2f3542;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .dashboard-section {
+        flex-direction: column;
+    }
+}

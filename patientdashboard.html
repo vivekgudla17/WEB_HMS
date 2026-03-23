@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MedCare — Patient Dashboard</title>
+
+  <!-- Boxicons (icons) -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/patientdashboard.css">
+
+  <meta name="theme-color" content="#061826">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner container">
+      <div class="brand">
+        <a href="#" class="logo">MedCare</a>
+        <span class="tag">Compassionate care, modern science</span>
+      </div>
+
+      <nav class="topnav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#features">Services</a></li>
+          <li><a href="#doctors">Doctors</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="logout" href="logout.php" title="Log out">Log Out</a></li>
+        </ul>
+      </nav>
+
+      <button id="mobileToggle" class="hamburger" aria-label="Open menu">
+        <i class='bx bx-menu'></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO / Storytelling -->
+  <section id="hero" class="hero" aria-labelledby="hero-title">
+    <div class="hero-bg" style="background-image:url('https://www.cancertherapyadvisor.com/wp-content/uploads/sites/12/2021/03/child-patient_G_925542176.jpg')"></div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content container">
+      <div class="eyebrow">Patient Portal</div>
+      <h1 id="hero-title">You're not just a patient — you're a person with a story.</h1>
+      <p class="lead">At MedCare we blend cutting-edge treatment with human connection. See your labs, book appointments, check bed & blood availability, and share feedback — all in one secure place.</p>
+
+      <div class="hero-actions">
+        <a href="#features" class="btn primary">Explore Services</a>
+        <a href="disease_symptoms.html" class="btn ghost">Symptom Checker</a>
+      </div>
+
+      <div class="meta-cards">
+        <div class="meta-card">
+          <div class="meta-value">24/7</div>
+          <div class="meta-label">Emergency Care</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-value">120+</div>
+          <div class="meta-label">Specialists</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-value">~</div>
+          <div class="meta-label">Personalised Plans</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <main>
+    <section id="features" class="features-section container">
+      <h2 class="section-title">What we do — services built around you</h2>
+
+      <div class="features-grid">
+        <a href="disease_symptoms.html" class="feature-card" data-feature="Diseases">
+          <i class='bx bx-calendar'></i>
+          <h3>Diseases</h3>
+          <p>Identify likely conditions from symptoms, get guidance, and book with a specialist.</p>
+        </a>
+
+        <a href="Patientlab.html" class="feature-card" data-feature="Lab Tests">
+          <i class='bx bxs-flask'></i>
+          <h3>Lab Tests</h3>
+          <p>Fast results, secure access to reports, and expert interpretation when you need it most.</p>
+        </a>
+
+        <a href="Pharmacy.html" class="feature-card" data-feature="Pharmacy">
+          <i class='bx bx-capsule'></i>
+          <h3>Pharmacy</h3>
+          <p>Order medications, check availability and get reminders for refills and doses.</p>
+        </a>
+       <a href="bedavailability.html" class="feature-card" data-feature="Bed Availability">
+    <i class='bx bx-bed'></i>
+    <h3>Bed Availability</h3>
+    <p>Real-time bed status by ward — find the right level of care instantly.</p>
+</a>
+
+
+        <a href="Bloodpatient.html" class="feature-card" data-feature="Blood">
+          <i class='bx bx-donate-blood'></i>
+          <h3>Blood</h3>
+          <p>View current inventory, request units, and learn how to donate.</p>
+        </a>
+
+        <a href="feedbackform.html" class="feature-card" data-feature="Feedback">
+          <i class='bx bx-message-detail'></i>
+          <h3>Feedback</h3>
+          <p>Share your experience — we listen and improve care from what you tell us.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- DOCTORS / Meet the team (carousel-like grid) -->
+    <section id="doctors" class="doctors container">
+      <h2 class="section-title">Meet our specialists</h2>
+
+      <div class="doctors-grid">
+        <div class="doctor">
+          <img src="img3.jpg" alt="Dr. Alice Green — Cardiology">
+          <div class="doctor-info">
+            <h4>Dr. Alice Green</h4>
+            <p>Cardiology — "Heart health, human first."</p>
+            <a class="btn small" href="#">View Profile</a>
+          </div>
+        </div>
+
+        <div class="doctor">
+          <img src="img8.jpg" alt="Dr. Robert Brown — Neurology">
+          <div class="doctor-info">
+            <h4>Dr. Robert Brown</h4>
+            <p>Neurology — Empathy meets expertise.</p>
+            <a class="btn small" href="#">View Profile</a>
+          </div>
+        </div>
+
+        <div class="doctor">
+          <img src="img7.jpg" alt="Dr. Emily White — Pediatrics">
+          <div class="doctor-info">
+            <h4>Dr. Emily White</h4>
+            <p>Pediatrics — Gentle care for little ones.</p>
+            <a class="btn small" href="#">View Profile</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Story / Patient story -->
+    <section class="story container">
+      <div class="story-grid">
+        <div class="story-media">
+          <img src="assets/story-thumb.jpg" alt="Patient story thumbnail">
+        </div>
+        <div class="story-content">
+          <h2>From worry to recovery — one family's journey</h2>
+          <p class="muted">When little Aarav came in frightened, our team worked overnight to diagnose, comfort, and treat. Healing takes science — and people who care. Ready to start your own journey?</p>
+          <div class="story-actions">
+            <a href="Patientlab.html" class="btn outline">See Lab Results</a>
+            <a href="disease_symptoms.html" class="btn primary">Start Symptom Check</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / Footer CTA -->
+    <section id="contact" class="contact container">
+      <div class="contact-grid">
+        <div>
+          <h3>Need immediate help?</h3>
+          <p class="muted">Call our emergency line or request an urgent appointment now.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="tel:+911234567890" class="btn primary">Call Emergency</a>
+          <a href="feedbackform.html" class="btn ghost">Request Appointment</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <h4>MedCare</h4>
+        <p class="muted">123 Health St · Wellness City · Tel: (123) 456-7890</p>
+      </div>
+      <div class="footer-right">
+        <nav>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Careers</a>
+        </nav>
+        <p class="muted">© <span id="year"></span> MedCare. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/patientdashboard.js"></script>
+</body>
+</html>

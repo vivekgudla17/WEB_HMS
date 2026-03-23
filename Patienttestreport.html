@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Test Reports</title>
+    <link rel="stylesheet" href="Patienttestreport.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <h1><i class="fas fa-notes-medical"></i> My Test Reports</h1>
+    </div>
+</header>
+
+<main class="container">
+
+    <div class="filter-section">
+        <input type="date" id="filterDate" placeholder="Filter by date">
+        <select id="filterTest">
+            <option value="">All Test Types</option>
+            <option value="Blood Test">Blood Test</option>
+            <option value="Urine Test">Urine Test</option>
+            <option value="COVID-19 Test">COVID-19 Test</option>
+            <option value="X-Ray">X-Ray</option>
+            <option value="MRI Scan">MRI Scan</option>
+        </select>
+        <button id="applyFilter">Filter</button>
+    </div>
+
+    <div id="reportList" class="report-list">
+        <!-- Reports will be dynamically injected here -->
+    </div>
+
+</main>
+
+<footer class="footer">
+    <p>&copy; 2024 HealthCare. All Rights Reserved.</p>
+</footer>
+
+<script src="Patienttestreport.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor's Video Call Interface</title>
+    <link rel="stylesheet" href="doctor_videocall.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <img src="medcare2.jpg" alt="Hospital Logo">
+                </a>
+                <ul>
+                    <li><a href="doctorprofile.html">Doctor's Profile</a></li>
+                    <li><a href="viewappointments.html">Appointments</a></li>
+                    <li><a href="loginpagepatient.html">Logout</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-headline">Video Call</h1>
+            <p class="hero-subheadline">Interact with registered patients through secure video calls.</p>
+        </div>
+    </section>
+
+    <section class="video-calls-section">
+        <div class="container">
+            <h2>Active Video Calls</h2>
+            <div class="video-calls-list">
+                <!-- Example of a video call item -->
+                <div class="video-call-card">
+                    <h3>Patient Name: Sarah Johnson</h3>
+                    <p>Appointment Time: 2:00 PM</p>
+                    <p>Status: <span class="status active">In Progress</span></p>
+                    <button class="btn call-btn" onclick="startCall('sarah')">Start Video Call</button>
+                </div>
+                <div class="video-call-card">
+                    <h3>Patient Name: Naresh Sharma</h3>
+                    <p>Appointment Time: 2:15 PM</p>
+                    <p>Status: <span class="status active">In Progress</span></p>
+                    <button class="btn call-btn" onclick="startCall('sarah')">Start Video Call</button>
+                </div>
+                <div class="video-call-card">
+                    <h3>Patient Name: Sipun </h3>
+                    <p>Appointment Time: 2:30 PM</p>
+                    <p>Status: <span class="status active">In Progress</span></p>
+                    <button class="btn call-btn" onclick="startCall('sarah')">Start Video Call</button>
+                </div>
+                <div class="video-call-card">
+                    <h3>Patient Name: Subham Satyajit</h3>
+                    <p>Appointment Time: 2:45 PM</p>
+                    <p>Status: <span class="status active">In Progress</span></p>
+                    <button class="btn call-btn" onclick="startCall('sarah')">Start Video Call</button>
+                </div>
+                <!-- Add more video call items here -->
+            </div>
+        </div>
+    </section>
+
+    <section class="patients-list">
+        <div class="container">
+            <h2>Registered Patients</h2>
+            <div class="patients-list-container">
+                <!-- Example of a patient item -->
+                <div class="patient-card">
+                    <h3>Patient Name: Michael Smith</h3>
+                    <p>Registered: Yes</p>
+                    <button class="btn call-btn" onclick="startCall('michael')">Start Video Call</button>
+                </div>
+                <div class="patient-card">
+                    <h3>Patient Name: Jessica Lee</h3>
+                    <p>Registered: Yes</p>
+                    <button class="btn call-btn" onclick="startCall('jessica')">Start Video Call</button>
+                </div>
+                <div class="patient-card">
+                    <h3>Patient Name: David Brown</h3>
+                    <p>Registered: Yes</p>
+                    <button class="btn call-btn" onclick="startCall('david')">Start Video Call</button>
+                </div>
+                <div class="patient-card">
+                    <h3>Patient Name: Emily Davis</h3>
+                    <p>Registered: Yes</p>
+                    <button class="btn call-btn" onclick="startCall('emily')">Start Video Call</button>
+                </div>
+                <div class="patient-card">
+                    <h3>Patient Name: Robert Wilson</h3>
+                    <p>Registered: Yes</p>
+                    <button class="btn call-btn" onclick="startCall('robert')">Start Video Call</button>
+                </div>
+                <div class="patient-card">
+                    <h3>Patient Name: Laura Martinez</h3>
+                    <p>Registered: Yes</p>
+                    <button class="btn call-btn" onclick="startCall('laura')">Start Video Call</button>
+                </div>
+                <div class="patient-card">
+                    <h3>Patient Name: Kevin Brown</h3>
+                    <p>Registered: Yes</p>
+                    <button class="btn call-btn" onclick="startCall('kevin')">Start Video Call</button>
+                </div>
+                <div class="patient-card">
+                    <h3>Patient Name: Sophia Clark</h3>
+                    <p>Registered: Yes</p>
+                    <button class="btn call-btn" onclick="startCall('sophia')">Start Video Call</button>
+                </div>
+                <div class="patient-card">
+                    <h3>Patient Name: James Wilson</h3>
+                    <p>Registered: Yes</p>
+                    <button class="btn call-btn" onclick="startCall('james')">Start Video Call</button>
+                </div>
+                <div class="patient-card">
+                    <h3>Patient Name: Olivia White</h3>
+                    <p>Registered: Yes</p>
+                    <button class="btn call-btn" onclick="startCall('olivia')">Start Video Call</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 MedCare Hospital. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="doctor_videocall.js"></script>
+</body>
+
+</html>

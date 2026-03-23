@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hospital Layout Map</title>
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="hospital_layout.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Hospital Layout Map</h1>
+    <nav>
+      <a href="management_dashboard.html" class="btn-back"><i class='bx bx-arrow-back'></i> Back to Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="layout-container">
+    <section class="floor-selector">
+      <label for="floor">Select Floor:</label>
+      <select id="floor">
+        <option value="ground">Ground Floor</option>
+        <option value="first">First Floor</option>
+        <option value="second">Second Floor</option>
+      </select>
+    </section>
+
+    <section class="map-container">
+      <div class="floor-map" id="floorMap">
+        <!-- Rooms will be rendered here dynamically -->
+      </div>
+    </section>
+
+    <section class="ward-info">
+      <h2>Room & Bed Info</h2>
+      <div id="info-box">
+        <p>Click on a room to see details.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2024 Hospital Management System</p>
+  </footer>
+
+  <script src="hospital_layout.js"></script>
+</body>
+</html>

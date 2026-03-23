@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hospital Billing Section</title>
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="billing_section.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Hospital Billing</h1>
+    <a href="management_dashboard.html" class="btn-back"><i class='bx bx-arrow-back'></i> Back to Dashboard</a>
+  </header>
+
+  <main class="billing-container">
+    <section class="patient-selection">
+      <label for="patient">Select Patient:</label>
+      <input type="text" id="patient" placeholder="Search patient by name or ID">
+    </section>
+
+    <section class="billing-form">
+      <h2>Invoice</h2>
+      <table id="invoiceTable">
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Quantity</th>
+            <th>Price ($)</th>
+            <th>Total ($)</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Dynamic Rows -->
+        </tbody>
+      </table>
+      <button id="addServiceBtn">Add Service</button>
+
+      <div class="totals">
+        <p>Subtotal: $<span id="subtotal">0</span></p>
+        <p>Tax (5%): $<span id="tax">0</span></p>
+        <p><strong>Total: $<span id="total">0</span></strong></p>
+      </div>
+
+      <div class="billing-actions">
+        <button id="generateInvoice">Generate Invoice</button>
+        <button id="printInvoice">Print</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2024 Hospital Management System</p>
+  </footer>
+
+  <script src="billing_section.js"></script>
+</body>
+</html>

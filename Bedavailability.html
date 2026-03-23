@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bed Availability | MedCare Hospital</title>
+    <link rel="stylesheet" href="bedavailability.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <h2>MedCare Multi-Speciality Hospital</h2>
+        <p>Real-time Bed Monitoring Dashboard</p>
+    </header>
+
+    <div class="container">
+
+        <h1 class="title">Current Bed Availability</h1>
+
+        <div class="cards">
+
+            <div class="bed-card" data-bed="General Ward" data-status="available">
+                <i class='bx bx-hotel icon'></i>
+                <h3>General Ward</h3>
+                <p>Available: <strong>12</strong></p>
+            </div>
+
+            <div class="bed-card" data-bed="ICU" data-status="unavailable">
+                <i class='bx bx-plus-medical icon'></i>
+                <h3>ICU</h3>
+                <p class="full">Unavailable</p>
+            </div>
+
+            <div class="bed-card" data-bed="Maternity Ward" data-status="available">
+                <i class='bx bx-baby-carriage icon'></i>
+                <h3>Maternity Ward</h3>
+                <p>Available: <strong>4</strong></p>
+            </div>
+
+        </div>
+
+        <div class="selection-box">
+            <h3>Selected Bed Type:</h3>
+            <div id="selectedText">None</div>
+        </div>
+
+        <button id="bookBtn" class="book-btn" disabled>Proceed to Book</button>
+
+    </div>
+
+    <script src="bedavailability.js"></script>
+
+</body>
+</html>

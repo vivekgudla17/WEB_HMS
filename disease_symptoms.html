@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Symptom Checker</title>
+<link rel="stylesheet" href="disease_symptoms.css">
+<!-- Google Fonts --> 
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<!-- Font Awesome for Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+    <div class="logo">
+        <a href="#"><i class="fas fa-clinic-medical"></i> HealthCare</a>
+    </div>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="language-selector">
+        <select name="language" id="language">
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+            <option value="es">Spanish</option>
+        </select>
+    </div>
+</nav>
+
+<div class="container">
+    <!-- Symptom Input Card -->
+    <div class="card form-card">
+        <h2><i class="fas fa-notes-medical"></i> Symptom Checker</h2>
+        <form id="symptomForm">
+            <label for="symptom">Enter your symptoms:</label>
+            <input type="text" id="symptom" name="symptom" placeholder="e.g., cough, fever, cold, vomiting" required>
+            <button type="submit">Check Departments & Doctors</button>
+        </form>
+    </div>
+
+    <!-- Result Display Card -->
+    <div class="card result-card" id="resultCard">
+        <h2><i class="fas fa-stethoscope"></i> Recommendations</h2>
+        <div id="departmentResult"></div>
+        <div id="doctorResult"></div>
+        <button id="resetBtn" class="book-button">Check Again</button>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>&copy; 2024 HealthCare. All Rights Reserved.</p>
+    <ul class="social-links">
+        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+    </ul>
+</footer>
+
+<script src="disease_symptoms.js"></script>
+</body>
+</html>

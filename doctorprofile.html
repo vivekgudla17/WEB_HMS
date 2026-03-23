@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Profile</title>
+    <link rel="stylesheet" href="doctorprofile.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <header class="header">
+        <div class="navbar">
+            <div class="logo">
+                <img src="medcare2.jpg" alt="Hospital Logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="doctordashboard.html">Home</a></li>
+                <li><a href="viewappointments.html">Appointments</a></li>
+                <li><a href="doctorprofile.html">Profile</a></li>
+                <li><a href="loginpagepatient.html">Logout</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="profile-section">
+            <div class="profile-header">
+                <h1>Doctor's Profile</h1>
+            </div>
+
+            <div class="profile-info">
+                <div class="profile-pic-container">
+                    <img src="doc8.jpg" alt="Doctor Profile Picture" class="profile-pic">
+                </div>
+                <div class="profile-details">
+                    <h2 id="doctorName">Dr. Ellie Marcus</h2>
+                    <p><strong>Specialization:</strong> <span id="specialization">Cardiologist</span></p>
+                    <p><strong>Email:</strong> <span id="email">ellie.marcus@hospital.com</span></p>
+                    <p><strong>Phone:</strong> <span id="phone">(123) 456-7890</span></p>
+                    <p><strong>Office Location:</strong> <span id="location">Room 301, Cardiology Dept.</span></p>
+                    <p><strong>Qualifications:</strong> <span id="qualifications">MD, FACC</span></p>
+                    <p><strong>Experience:</strong> <span id="experience">15 years in Cardiology</span></p>
+                </div>
+            </div>
+
+            <div class="update-section">
+                <h2>Update Your Information</h2>
+                <form id="update-form">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" value="Dr. Ellie Marcus">
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" value="ellie.marcus@hospital.com">
+
+                    <label for="phone">Phone:</label>
+                    <input type="text" id="phone" name="phone" value="(123) 456-7890">
+
+                    <label for="location">Office Location:</label>
+                    <input type="text" id="location" name="location" value="Room 301, Cardiology Dept.">
+
+                    <label for="specialization">Specialization:</label>
+                    <input type="text" id="specialization" name="specialization" value="Cardiologist">
+
+                    <label for="qualifications">Qualifications:</label>
+                    <input type="text" id="qualifications" name="qualifications" value="MD, FACC">
+
+                    <label for="experience">Experience:</label>
+                    <input type="text" id="experience" name="experience" value="15 years in Cardiology">
+
+                    <button type="submit" class="submit-button">Update</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 MedCare. All rights reserved.</p>
+    </footer>
+
+    <script src="doctorprofile.js"></script>
+</body>
+</html>

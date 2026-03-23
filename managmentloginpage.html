@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Login</title>
+    <link rel="stylesheet" href="managmentloginpage.css">
+</head>
+<body>
+
+    <!-- Header Section with Navigation Bar -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="javascript:history.back()" class="logo">
+                    <img src="logo.jpg" alt="Hospital Logo">
+                </a>
+                <ul>
+                    <li><a href="javascript:history.back()">Home</a></li>
+                    <li><a href="loginpagepatient.html">Patient Login</a></li>
+                    <li><a href="Aboutuspage.html">About Us</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn">Language</a>
+                        <div class="dropdown-content">
+                            <a href="#">English</a>
+                            <a href="#">Hindi</a>
+                            <a href="#">Spanish</a>
+                            <a href="#">Dutch</a>
+                            <a href="#">More...</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Login Form Section -->
+    <div class="loginform">
+        <div class="heading">Sign In</div>
+        <form action="" class="form" id="loginForm">
+            <select required class="input" name="user-type" id="userType">
+                <option value="doctor">Doctor</option>
+                <option value="staff">Management Staff</option>
+            </select>
+            <input required class="input" type="text" name="id" id="id" placeholder="Enter ID">
+            <input required class="input" type="password" name="password" id="password" placeholder="Enter Password">
+            <span class="forgot-password"><a href="#">Forgot Password?</a></span>
+            <input class="login-button" type="submit" value="Sign In">
+        </form>
+        <span class="agreement"><a href="#">Learn user license agreement</a></span>
+    </div>
+
+    <!-- About Us Section -->
+    <section class="about-us" id="about-us">
+        <div class="container">
+            <h2>About MedCare</h2>
+            <p>We are dedicated to providing the highest quality healthcare. Our team of professionals is here to ensure your well-being, with advanced medical technologies and compassionate care.</p>
+            <ul>
+                <li><strong>Mission:</strong> To provide exceptional healthcare services.</li>
+                <li><strong>Vision:</strong> To be the leading healthcare provider.</li>
+                <li><strong>Values:</strong> Compassion, Excellence, Integrity.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a> |
+                <a href="#">Terms and Conditions</a> |
+                <a href="#">Careers</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="managmentloginpage.js"></script>
+</body>
+</html>

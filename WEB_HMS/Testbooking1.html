@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Booking</title>
+    <link rel="stylesheet" href="Testbooking1.css">
+</head>
+<body>
+
+<div class="container">
+    <h3>Test Booking</h3>
+
+    <form id="bookingForm">
+        
+        <label for="date">Select Date:</label>
+        <input type="date" id="date" name="date" required>
+        
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+        
+        <label for="contact">Contact Information:</label>
+        <input type="text" id="contact" name="contact" placeholder="Phone or Email" required>
+        
+        <input type="submit" value="Book Test">
+    </form>
+
+    <p>For any inquiries, please contact us at <a href="tel:+1234567890">+1234567890</a> or <a href="mailto:info@hospital.com">info@hospital.com</a>.</p>
+</div>
+
+<script>
+    // Prevent past dates from being selected
+    var today = new Date().toISOString().split('T')[0];
+    document.getElementById("date").setAttribute('min', today);
+
+    document.getElementById('bookingForm').addEventListener('submit', function(event) {
+        event.preventDefault(); // Prevents the form from submitting in the traditional way
+        
+        // Redirect to the confirmation page
+        window.location.href = 'confirmation.html';
+    });
+</script>
+
+</body>
+</html>

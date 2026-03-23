@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Inventory Management</title>
+    <link rel="stylesheet" href="inventory.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <h1>Hospital Inventory Management</h1>
+    </header>
+
+    <main class="container">
+        <!-- Inventory Form -->
+        <div class="inventory-form card">
+            <h2><i class='bx bx-plus-medical'></i> Add / Update Medicine</h2>
+            <form id="inventoryForm">
+                <label for="medicineName">Medicine Name:</label>
+                <input type="text" id="medicineName" required placeholder="Enter medicine name">
+
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity" required min="1" placeholder="Enter quantity">
+
+                <label for="expiry">Expiry Date:</label>
+                <input type="date" id="expiry" required>
+
+                <button type="submit">Add / Update Medicine</button>
+            </form>
+        </div>
+
+        <!-- Inventory Table -->
+        <div class="inventory-table card">
+            <h2><i class='bx bx-table'></i> Current Inventory</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Medicine</th>
+                        <th>Quantity</th>
+                        <th>Expiry Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="inventoryList">
+                    <!-- Dynamic rows will appear here -->
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer class="footer">
+        &copy; 2025 Hospital Inventory. All Rights Reserved.
+    </footer>
+
+    <script src="inventory.js"></script>
+</body>
+</html>

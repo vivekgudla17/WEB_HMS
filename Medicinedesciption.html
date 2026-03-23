@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicine Description</title>
+    <link rel="stylesheet" href="Medicinedesciption.css"> <!-- Corrected typo -->
+    <script src="Medicinedesciption.js"></script> <!-- Corrected typo -->
+</head>
+<body>
+    <div class="medicine-description-container">
+        <h1>Medicine Description</h1>
+
+        <!-- Search Box -->
+        <input type="text" id="search-medicine" placeholder="Search for medicine...">
+
+        <!-- Medicine Info -->
+        <div class="medicine-info" id="medicine-list">
+            <!-- Medicine Items -->
+            <!-- Existing Medicines -->
+            <div class="medicine-item" data-name="Paracetamol">
+                <h2>Paracetamol</h2>
+                <p><strong>Brand:</strong> Tylenol</p>
+                <p><strong>Active Ingredients:</strong> Paracetamol</p>
+                <p><strong>Indications:</strong> Used to relieve mild to moderate pain and reduce fever.</p>
+                <p><strong>Dosage and Administration:</strong> Take 1 tablet every 4-6 hours as needed. Do not exceed 4 grams per day.</p>
+                <p><strong>Side Effects:</strong> Nausea, rash, liver damage (rare)</p>
+                <p><strong>Warnings and Precautions:</strong> Avoid if allergic to paracetamol or if you have severe liver disease.</p>
+                <p><strong>Drug Interactions:</strong> May interact with blood thinners like warfarin.</p>
+                <p><strong>Storage Instructions:</strong> Store at room temperature, away from moisture and heat.</p>
+                <p><strong>Manufacturer:</strong> Johnson & Johnson</p>
+            </div>
+
+            <div class="medicine-item" data-name="Ibuprofen">
+                <h2>Ibuprofen</h2>
+                <p><strong>Brand:</strong> Advil</p>
+                <p><strong>Active Ingredients:</strong> Ibuprofen</p>
+                <p><strong>Indications:</strong> Used to relieve pain, reduce inflammation, and lower fever.</p>
+                <p><strong>Dosage and Administration:</strong> Take 1-2 tablets every 6-8 hours as needed. Do not exceed 1200 mg per day.</p>
+                <p><strong>Side Effects:</strong> Stomach upset, nausea, dizziness</p>
+                <p><strong>Warnings and Precautions:</strong> Avoid if you have a history of stomach ulcers or kidney disease.</p>
+                <p><strong>Drug Interactions:</strong> May interact with anticoagulants and other anti-inflammatory drugs.</p>
+                <p><strong>Storage Instructions:</strong> Store at room temperature, away from light and moisture.</p>
+                <p><strong>Manufacturer:</strong> Pfizer</p>
+            </div>
+
+            <div class="medicine-item" data-name="Amoxicillin">
+                <h2>Amoxicillin</h2>
+                <p><strong>Brand:</strong> Amoxil</p>
+                <p><strong>Active Ingredients:</strong> Amoxicillin</p>
+                <p><strong>Indications:</strong> Used to treat bacterial infections including respiratory and urinary tract infections.</p>
+                <p><strong>Dosage and Administration:</strong> Take 250-500 mg every 8 hours, depending on the infection.</p>
+                <p><strong>Side Effects:</strong> Diarrhea, rash, nausea</p>
+                <p><strong>Warnings and Precautions:</strong> Avoid if allergic to penicillin or other antibiotics.</p>
+                <p><strong>Drug Interactions:</strong> May interact with anticoagulants and other antibiotics.</p>
+                <p><strong>Storage Instructions:</strong> Store in a cool, dry place. Refrigerate suspension forms.</p>
+                <p><strong>Manufacturer:</strong> GlaxoSmithKline</p>
+            </div>
+
+            <div class="medicine-item" data-name="Loratadine">
+                <h2>Loratadine</h2>
+                <p><strong>Brand:</strong> Claritin</p>
+                <p><strong>Active Ingredients:</strong> Loratadine</p>
+                <p><strong>Indications:</strong> Used to relieve symptoms of allergic rhinitis and chronic urticaria (hives).</p>
+                <p><strong>Dosage and Administration:</strong> Take 10 mg once daily.</p>
+                <p><strong>Side Effects:</strong> Headache, dry mouth, drowsiness (rare)</p>
+                <p><strong>Warnings and Precautions:</strong> Avoid if you have liver or kidney issues.</p>
+                <p><strong>Drug Interactions:</strong> May interact with certain antifungal and antibiotic medications.</p>
+                <p><strong>Storage Instructions:</strong> Store at room temperature away from direct sunlight.</p>
+                <p><strong>Manufacturer:</strong> Bayer</p>
+            </div>
+
+            <div class="medicine-item" data-name="Metformin">
+                <h2>Metformin</h2>
+                <p><strong>Brand:</strong> Glucophage</p>
+                <p><strong>Active Ingredients:</strong> Metformin</p>
+                <p><strong>Indications:</strong> Used to manage blood sugar levels in type 2 diabetes.</p>
+                <p><strong>Dosage and Administration:</strong> Start with 500 mg twice daily with meals, adjust as needed.</p>
+                <p><strong>Side Effects:</strong> Gastrointestinal discomfort, lactic acidosis (rare)</p>
+                <p><strong>Warnings and Precautions:</strong> Monitor kidney function regularly; avoid if you have kidney or liver disease.</p>
+                <p><strong>Drug Interactions:</strong> May interact with other diabetic medications and contrast agents for imaging.</p>
+                <p><strong>Storage Instructions:</strong> Store at room temperature, away from moisture and heat.</p>
+                <p><strong>Manufacturer:</strong> Merck</p>
+            </div>
+
+            <!-- Additional Medicines -->
+            <div class="medicine-item" data-name="Aspirin">
+                <h2>Aspirin</h2>
+                <p><strong>Brand:</strong> Bayer</p>
+                <p><strong>Active Ingredients:</strong> Acetylsalicylic Acid</p>
+                <p><strong>Indications:</strong> Used to reduce fever, pain, and inflammation.</p>
+                <p><strong>Dosage and Administration:</strong> Take 1-2 tablets every 4-6 hours as needed.</p>
+                <p><strong>Side Effects:</strong> Stomach pain, bleeding, rash</p>
+                <p><strong>Warnings and Precautions:</strong> Avoid if allergic to aspirin or if you have gastrointestinal bleeding issues.</p>
+                <p><strong>Drug Interactions:</strong> May interact with blood thinners and other anti-inflammatory drugs.</p>
+                <p><strong>Storage Instructions:</strong> Store at room temperature, away from light and moisture.</p>
+                <p><strong>Manufacturer:</strong> Bayer</p>
+            </div>
+
+            <div class="medicine-item" data-name="Cetirizine">
+                <h2>Cetirizine</h2>
+                <p><strong>Brand:</strong> Zyrtec</p>
+                <p><strong>Active Ingredients:</strong> Cetirizine</p>
+                <p><strong>Indications:</strong> Used to relieve allergy symptoms such as sneezing and runny nose.</p>
+                <p><strong>Dosage and Administration:</strong> Take 10 mg once daily.</p>
+                <p><strong>Side Effects:</strong> Drowsiness, dry mouth, headache</p>
+                <p><strong>Warnings and Precautions:</strong> Avoid if you have liver or kidney problems.</p>
+                <p><strong>Drug Interactions:</strong> May interact with alcohol and other sedatives.</p>
+                <p><strong>Storage Instructions:</strong> Store at room temperature, away from moisture.</p>
+                <p><strong>Manufacturer:</strong> Johnson & Johnson</p>
+            </div>
+
+            <div class="medicine-item" data-name="Diphenhydramine">
+                <h2>Diphenhydramine</h2>
+                <p><strong>Brand:</strong> Benadryl</p>
+                <p><strong>Active Ingredients:</strong> Diphenhydramine</p>
+                <p><strong>Indications:</strong> Used to relieve symptoms of allergy, hay fever, and the common cold.</p>
+                <p><strong>Dosage and Administration:</strong> Take 25-50 mg every 4-6 hours as needed.</p>
+                <p><strong>Side Effects:</strong> Drowsiness, dry mouth, dizziness</p>
+                <p><strong>Warnings and Precautions:</strong> Avoid if you have a history of glaucoma or urinary retention.</p>
+                <p><strong>Drug Interactions:</strong> May interact with other sedatives and alcohol.</p>
+                <p><strong>Storage Instructions:</strong> Store at room temperature, away from light and moisture.</p>
+                <p><strong>Manufacturer:</strong> Pfizer</p>
+            </div>
+
+            
+            <div class="medicine-item" data-name="Ranitidine">
+                <h2>Ranitidine</h2>
+                <p><strong>Brand:</strong> Zantac</p>
+                <p><strong>Active Ingredients:</strong> Ranitidine</p>
+                <p><strong>Indications:</strong> Used to treat and prevent ulcers in the stomach and intestines, and to reduce symptoms of gastroesophageal reflux disease (GERD).</p>
+                <p><strong>Dosage and Administration:</strong> Take 150 mg twice daily or 300 mg once daily before bedtime.</p>
+                <p><strong>Side Effects:</strong> Headache, constipation, diarrhea</p>
+                <p><strong>Warnings and Precautions:</strong> Avoid if you have kidney problems or a history of stomach cancer.</p>
+                <p><strong>Drug Interactions:</strong> May interact with certain antidepressants and antifungals.</p>
+                <p><strong>Storage Instructions:</strong> Store at room temperature, away from moisture and heat.</p>
+                <p><strong>Manufacturer:</strong> GlaxoSmithKline</p>
+            </div>
+
+            <div class="medicine-item" data-name="Sinarest">
+                <h2>Sinarest</h2>
+                <p><strong>Brand:</strong> Sinarest</p>
+                <p><strong>Active Ingredients:</strong> Paracetamol, Chlorpheniramine Maleate, Phenylephrine</p>
+                <p><strong>Indications:</strong> Used to relieve symptoms of cold and flu such as fever, nasal congestion, and runny nose.</p>
+                <p><strong>Dosage and Administration:</strong> Take 1 tablet every 4-6 hours as needed. Do not exceed 6 tablets in 24 hours.</p>
+                <p><strong>Side Effects:</strong> Drowsiness, dizziness, dry mouth</p>
+                <p><strong>Warnings and Precautions:</strong> Avoid if you have a history of liver disease or if you are taking other sedatives.</p>
+                <p><strong>Drug Interactions:</strong> May interact with other antihistamines, decongestants, and alcohol.</p>
+                <p><strong>Storage Instructions:</strong> Store at room temperature, away from light and moisture.</p>
+                <p><strong>Manufacturer:</strong> GlaxoSmithKline</p>
+            </div>
+
+            <div class="medicine-item" data-name="Lzetrim">
+                <h2>Lzetrim</h2>
+                <p><strong>Brand:</strong> Lzetrim</p>
+                <p><strong>Active Ingredients:</strong> L-carnitine, Garcinia Cambogia</p>
+                <p><strong>Indications:</strong> Used as a weight loss supplement to aid in fat metabolism and appetite control.</p>
+                <p><strong>Dosage and Administration:</strong> Take 1-2 capsules twice daily before meals, or as directed by a healthcare provider.</p>
+                <p><strong>Side Effects:</strong> Nausea, gastrointestinal discomfort, headache</p>
+                <p><strong>Warnings and Precautions:</strong> Consult a healthcare provider before use, especially if you have underlying health conditions or are taking other medications.</p>
+                <p><strong>Drug Interactions:</strong> May interact with anticoagulants and other weight loss supplements. Consult a healthcare provider for specific interactions.</p>
+                <p><strong>Storage Instructions:</strong> Store in a cool, dry place, away from direct sunlight and moisture.</p>
+                <p><strong>Manufacturer:</strong> Various manufacturers</p>
+            </div>
+
+            <div class="medicine-item" data-name="Ornadazole">
+                <h2>Ornadazole</h2>
+                <p><strong>Brand:</strong> Ornadazole</p>
+                <p><strong>Active Ingredients:</strong> Ornidazole</p>
+                <p><strong>Indications:</strong> Used to treat protozoal infections and certain anaerobic bacterial infections.</p>
+                <p><strong>Dosage and Administration:</strong> Take 500 mg twice daily for 5-10 days, or as prescribed by a healthcare provider.</p>
+                <p><strong>Side Effects:</strong> Nausea, headache, dizziness</p>
+                <p><strong>Warnings and Precautions:</strong> Avoid alcohol during treatment. Use with caution in patients with liver impairment.</p>
+                <p><strong>Drug Interactions:</strong> May interact with alcohol and other medications affecting liver function.</p>
+                <p><strong>Storage Instructions:</strong> Store at room temperature, away from moisture and light.</p>
+                <p><strong>Manufacturer:</strong> Various manufacturers</p>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

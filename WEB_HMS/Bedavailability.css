@@ -1,0 +1,140 @@
+/* 🌿 Layout & Background */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #a6e3e9, #cbf1f5);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  width: 90%;
+  max-width: 750px;
+}
+
+h1 {
+  color: #033a33;
+  margin-bottom: 25px;
+  font-size: 26px;
+}
+
+/* 🛏️ Bed Grid */
+.bed-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.bed {
+  padding: 25px 0;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 600;
+  cursor: pointer;
+  color: #fff;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.bed.available {
+  background: rgba(72, 239, 128, 0.3);
+  color: #0d4c27;
+}
+
+.bed.unavailable {
+  background: rgba(255, 0, 0, 0.5);
+  color: #fff;
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+.bed.available:hover {
+  transform: scale(1.08);
+  background: rgba(255, 255, 255, 0.35);
+  box-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+
+.bed.selected {
+  background: rgba(33, 255, 181, 0.6);
+  box-shadow: 0 0 15px rgba(33, 255, 181, 0.8);
+  transform: scale(1.1);
+  border: 2px solid #0a8c7a;
+}
+
+/* 🧾 Form Styling */
+#detailsForm {
+  display: none;
+  margin-top: 20px;
+  text-align: left;
+  animation: fadeIn 0.4s ease;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 15px;
+  resize: none;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #099c8c;
+  background-color: #f0fdfa;
+}
+
+#bookBtn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background-color: #0d8b74;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#bookBtn:hover {
+  background-color: #066c5d;
+}
+
+/* ✅ Confirmation Message */
+#confirmation {
+  display: none;
+  margin-top: 25px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #0c614d;
+  background: rgba(255, 255, 255, 0.3);
+  padding: 15px;
+  border-radius: 10px;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

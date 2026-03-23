@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Feedback Form</title>
+    <link rel="stylesheet" href="feedbackform.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hospital Feedback Form</h1>
+        <form id="feedbackForm">
+            <!-- General Information -->
+            <fieldset>
+                <legend>1. General Information</legend>
+                
+                <!-- Hospital Name -->
+                <label for="hospitalName">Hospital Name:</label>
+                <input type="text" id="hospitalName" name="hospitalName" required>
+                
+                <label for="dateOfVisit">Date of Visit:</label>
+                <input type="date" id="dateOfVisit" name="dateOfVisit" required>
+                
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name">
+                
+                <label for="contact">Contact Information (Optional):</label>
+                <input type="text" id="contact" name="contact" placeholder="Phone Number">
+                <input type="email" id="email" name="email" placeholder="Email Address">
+            </fieldset>
+            
+            <!-- Doctor Feedback -->
+            <fieldset>
+                <legend>2. Doctor Feedback</legend>
+                <label for="doctorName">Doctor's Name:</label>
+                <input type="text" id="doctorName" name="doctorName" required>
+                
+                <label>Professionalism:</label>
+                <select name="professionalism" required>
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Poor</option>
+                </select>
+                
+                <label>Communication Skills:</label>
+                <select name="communication" required>
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Poor</option>
+                </select>
+                
+                <label>Empathy and Care:</label>
+                <select name="empathy" required>
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Poor</option>
+                </select>
+                
+                <label>Explanation of Diagnosis and Treatment:</label>
+                <select name="explanation" required>
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Poor</option>
+                </select>
+                
+                <label>Overall Satisfaction with the Doctor:</label>
+                <select name="overallDoctor" required>
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Poor</option>
+                </select>
+                
+                <label for="doctorComments">Additional Comments about the Doctor:</label>
+                <textarea id="doctorComments" name="doctorComments"></textarea>
+            </fieldset>
+            
+            <!-- Hospital Feedback -->
+            <fieldset>
+                <legend>3. Hospital Feedback</legend>
+                <label>Cleanliness:</label>
+                <select name="cleanliness" required>
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Poor</option>
+                </select>
+                
+                <label>Staff Friendliness:</label>
+                <select name="staffFriendliness" required>
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Poor</option>
+                </select>
+                
+                <label>Waiting Time:</label>
+                <select name="waitingTime" required>
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Poor</option>
+                </select>
+                
+                <label>Facilities and Equipment:</label>
+                <select name="facilities" required>
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Poor</option>
+                </select>
+                
+                <label>Overall Satisfaction with the Hospital:</label>
+                <select name="overallHospital" required>
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Poor</option>
+                </select>
+                
+                <label for="hospitalComments">Additional Comments about the Hospital:</label>
+                <textarea id="hospitalComments" name="hospitalComments"></textarea>
+            </fieldset>
+            
+            <!-- Site Feedback -->
+            <fieldset>
+                <legend>4. Site Feedback</legend>
+                <label>Ease of Navigation:</label>
+                <select name="navigation" required>
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Poor</option>
+                </select>
+                
+                <label>Information Availability:</label>
+                <select name="information" required>
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Poor</option>
+                </select>
+                
+                <label>Design and Aesthetics:</label>
+                <select name="design" required>
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Poor</option>
+                </select>
+                
+                <label>Functionality (Forms, Links, etc.):</label>
+                <select name="functionality" required>
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Poor</option>
+                </select>
+                
+                <label>Overall Experience with the Site:</label>
+                <select name="overallSite" required>
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Poor</option>
+                </select>
+                
+                <label for="siteComments">Additional Comments about the Site:</label>
+                <textarea id="siteComments" name="siteComments"></textarea>
+            </fieldset>
+            
+            <!-- Suggestions -->
+            <fieldset>
+                <legend>5. Suggestions for Improvement</legend>
+                <label for="suggestions">Please share any suggestions you have for improving our hospital, doctor services, or site:</label>
+                <textarea id="suggestions" name="suggestions"></textarea>
+            </fieldset>
+            
+            <button type="submit">Submit Feedback</button>
+        </form>
+    </div>
+    <script src="feedbackform.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MedCare — Patient Login</title>
+  <link rel="stylesheet" href="loginpagepatient.css">
+</head>
+<body>
+
+  <!-- full-screen background image (handled in CSS) -->
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="javascript:history.back()" class="logo">
+        <img src="logo.jpg" alt="MedCare Logo">
+      </a>
+
+      <ul>
+        <li><a href="#about-us">About Us</a></li>
+        <li><a href="#managmentloginpage">Management login</a></li>
+        <li class="dropdown">
+          <a href="#" class="dropbtn">Language</a>
+          <div class="dropdown-content">
+            <a href="#">English</a>
+            <a href="#">Hindi</a>
+            <a href="#">Spanish</a>
+            <a href="#">Dutch</a>
+            <a href="#">More...</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Login Form (glass card) -->
+  <main>
+    <div class="loginform">
+      <div class="heading">Sign In</div>
+
+      <form id="loginForm" class="form" autocomplete="off">
+        <input required class="input" type="email" id="email" name="email" placeholder="E-mail">
+        <input required class="input" type="password" id="password" name="password" placeholder="Password">
+
+        <div class="row small">
+          <span class="forgot-password"><a href="#">Forgot Password ?</a></span>
+        </div>
+
+        <input class="login-button" type="submit" value="Sign In">
+        <input class="login-button alt" type="button" value="Sign Up" onclick="window.location.href='signup.html'">
+
+        <p id="loginError" class="login-error" aria-live="polite"></p>
+      </form>
+
+      <div class="social-account-container">
+        <span class="title">Or Sign in with</span>
+        <div class="social-accounts">
+          <button class="social-button google" aria-label="Sign in with Google">
+            <!-- Google icon -->
+            <svg class="svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 512"><path d="M488 261.8C488 403.3 391.1 504 248 504 ..."/></svg>
+          </button>
+
+          <button class="social-button twitter" aria-label="Sign in with Twitter">
+            <svg class="svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M389.2 48h70.6L305.6 224.2 ..."/></svg>
+          </button>
+        </div>
+      </div>
+
+      <span class="agreement"><a href="#">Learn user licence agreement</a></span>
+    </div>
+  </main>
+
+  <!-- Content sections (unchanged features) -->
+  <section class="sliders">
+    <div class="container">
+      <h2>Our Features</h2>
+      <div class="slider" id="feature-slider" tabindex="0">
+        <div class="slide">State-of-the-Art Cardiology</div>
+        <div class="slide">24/7 Emergency Services</div>
+        <div class="slide">Advanced Diagnostic Tools</div>
+      </div>
+
+      <h2>What Our Patients Say</h2>
+      <div class="slider" id="testimonials-slider" tabindex="0">
+        <div class="slide">"The care I received was outstanding!" - John Doe</div>
+        <div class="slide">"The doctors are incredibly knowledgeable." - Jane Smith</div>
+        <div class="slide">"I felt at ease throughout my treatment." - Mary Johnson</div>
+      </div>
+
+      <h2>Meet Our Doctors</h2>
+      <div class="slider" id="doctors-slider" tabindex="0">
+        <div class="slide">
+          <img src="img9.jpg" alt="Dr Alice Green">
+          <p>Dr. Alice Green - Cardiology</p>
+        </div>
+        <div class="slide">
+          <img src="img8.jpg" alt="Dr Robert Brown">
+          <p>Dr. Robert Brown - Neurology</p>
+        </div>
+        <div class="slide">
+          <img src="img7.jpg" alt="Dr Emily White">
+          <p>Dr. Emily White - Pediatrics</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about-us" id="about-us">
+    <div class="container">
+      <h2>About MedCare</h2>
+      <p>We are dedicated to providing the highest quality healthcare. Our team of professionals is here to ensure your well-being, with advanced medical technologies and compassionate care.</p>
+      <ul>
+        <li><strong>Mission:</strong> To provide exceptional healthcare services.</li>
+        <li><strong>Vision:</strong> To be the leading healthcare provider.</li>
+        <li><strong>Values:</strong> Compassion, Excellence, Integrity.</li>
+      </ul>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms and Conditions</a>
+        <a href="#">Careers</a>
+      </div>
+
+      <div class="newsletter">
+        <p>Subscribe to our newsletter:</p>
+        <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Thanks — subscription saved (demo)')">
+          <input type="email" name="newsletter-email" placeholder="Enter your email" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </footer>
+
+  <script src="loginpagepatient.js"></script>
+</body>
+</html>

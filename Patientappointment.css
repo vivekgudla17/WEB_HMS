@@ -1,0 +1,311 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif; /* Clean, professional font */
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa; /* Light gray for a clinical feel */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navbar Styles */
+.navbar {
+    background-color: #047e96; /* Solid medical blue */
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.navbar .nav-links li {
+    margin-left: 30px;
+}
+
+.navbar .nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 10px 15px;
+    transition: background-color 0.3s ease;
+}
+
+.navbar .nav-links li a:hover {
+    background-color: rgba(255, 255, 255, 0.1); /* Subtle hover */
+    border-radius: 5px;
+}
+
+/* Image Container with Professional Background */
+.image-container {
+    position: relative;
+    width: 100%;
+    height: 60vh; /* Moderate height for balance */
+    overflow: hidden;
+}
+
+.blurred-image {
+    width: 100%;
+    height: 100%;
+    background: url('https://img.freepik.com/premium-photo/photo-capturing-sleek-modern-appearance-minimalist-hospital-recovery-room_933496-25270.jpg') no-repeat center center;
+    background-size: cover;
+    filter: blur(2px); /* Light blur for focus */
+}
+
+.overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5); /* Simple dark overlay */
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 80%;
+    width: 600px;
+}
+
+.overlay-text h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    font-weight: 700;
+    color: white;
+}
+
+.overlay-text p {
+    font-size: 22px;
+    margin: 0;
+}
+
+/* Features Section (Dashboard Widgets) */
+.features-section {
+    background-color: #ffffff;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.features-section h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #047e96;
+    font-weight: 600;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.feature-box {
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    transition: box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.feature-box:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle lift */
+}
+
+.feature-box i {
+    font-size: 48px;
+    color: #047e96;
+    margin-bottom: 20px;
+}
+
+.feature-box h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #333;
+    font-weight: 600;
+}
+
+.feature-box p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Remove underline for links */
+.features a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Footer */
+.footer {
+    background-color: #343a40;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-section {
+    flex: 1;
+    padding: 20px;
+    min-width: 250px;
+}
+
+.footer-section h4 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #adb5bd;
+}
+
+.footer-section p,
+.footer-section ul,
+.footer-section a {
+    font-size: 14px;
+    color: #adb5bd;
+    text-decoration: none;
+}
+
+.footer-section ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a:hover {
+    color: #047e96;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-icon {
+    font-size: 24px;
+    color: #adb5bd;
+    transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+    color: #047e96;
+}
+
+.footer-bottom {
+    background-color: #212529;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.footer-bottom p {
+    margin: 0;
+    font-size: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 10px 20px;
+        flex-direction: column;
+    }
+
+    .navbar .nav-links {
+        margin-top: 10px;
+    }
+
+    .navbar .nav-links li {
+        margin-left: 15px;
+    }
+
+    .image-container {
+        height: 40vh;
+    }
+
+    .overlay-text {
+        padding: 20px;
+        width: 90%;
+    }
+
+    .overlay-text h1 {
+        font-size: 32px;
+    }
+
+    .overlay-text p {
+        font-size: 18px;
+    }
+
+    .features-section {
+        padding: 40px 20px;
+    }
+
+    .features-section h2 {
+        font-size: 28px;
+    }
+
+    .feature-box {
+        padding: 20px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar .logo a {
+        font-size: 24px;
+    }
+
+    .navbar .nav-links li a {
+        font-size: 16px;
+        padding: 8px 12px;
+    }
+
+    .overlay-text h1 {
+        font-size: 24px;
+    }
+
+    .overlay-text p {
+        font-size: 16px;
+    }
+
+    .feature-box h3 {
+        font-size: 20px;
+    }
+
+    .feature-box p {
+        font-size: 14px;
+    }
+}
